@@ -1,5 +1,5 @@
 {
-    "default_engine": "naver",
+    "default_engine": "gemini",
     "daily_limit": 100,
     "usage_file": "/data/web_search_usage.json",
     "naver": {
